@@ -26,17 +26,27 @@ go mod tidy
 ```
 
 ## Kullanım 
-# HackerNews Haberlerini Çek
+# 1.Haberleri Çek
+```bash
 go run main.go -1
+```
 
-# Technopat Haberlerini Çek
+# 2.Haberleri Çek
+```bash
 go run main.go -2
+```
 
-# AA Teknoloji Haberlerini Çek
+# 3.Haberlerini Çek
+```bash
 go run main.go -3
+```
 
 # Yardım Menüsünü Göster
+```bash
 go run main.go -h
+```
 
 ## Filtreleme Örneği 
+```bash
 go run main.go -1 -date -description
+```
