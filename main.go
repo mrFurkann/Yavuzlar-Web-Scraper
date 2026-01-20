@@ -84,14 +84,12 @@ func globalScraper(url string, containerTag string, titleTag string, contentTag 
 
 func main() {
 
-	// Renk Tanımlamaları (TrueColor)
 	const (
-		Green = "\033[38;2;115;205;7m" // #73CD07
-		White = "\033[38;2;79;15;88m"  // #FFFFFF
+		Green = "\033[38;2;115;205;7m"
+		White = "\033[38;2;79;15;88m"
 		Reset = "\033[0m"
 	)
 
-	// Y-A-V-U-Z-L-A-R (Yeşil)
 	yavuzlar := `
      		__     __  _______  __      __  __     __  _______  __          __        _______ 
      		\ \   / / |  ___  | \ \    / / |  |   |  | |____   | |  |        /  \      |  ___  |
@@ -100,7 +98,6 @@ func main() {
            	   | |    |  ___  |    \  /    |  |___|  |   /  /___ |  |____ /  ____  \   | |  \ \ 
            	   |_|    |_|   |_|     \/     \_________/  /________||_______/__/    \__\  |_|   \_\`
 
-	// W-E-B S-C-R-A-P-E-R (Beyaz)
 	webScraper := `
     __      __      __  ________  _______         ______   ______  _______       __       _______  ________  _______ 
     \ \    /  \    / / |  ______| |  ___  \       / _____| / _____||  ___  \     /  \     |  ___  ||  ______| |  ___  \
@@ -109,14 +106,11 @@ func main() {
        \  /    \  /    | |______  | |___| |       ____) | | |____  | |  \ \   /  ____  \  | |      | |______  | |  \ \ 
         \/      \/     |________| |_______/      |______/  \______||_|   \_\ /__/    \__\ |_|      |________| |_|   \_\`
 
-	// ASCII Çıktısı
 	fmt.Println(Green + yavuzlar + Reset)
 	fmt.Println(White + webScraper + Reset)
 
-	// Alt satıra normal yazı
 	fmt.Printf("\n    \t\t\t\t\t\t%sYAVUZLAR %sWEB SCRAPER%s\n\n", Green, White, Reset)
 
-	// 1. Flag'leri tanımlıyoruz
 	site1 := flag.Bool("1", false, "displays the first news site")
 	site2 := flag.Bool("2", false, "displays the second news site")
 	site3 := flag.Bool("3", false, "displays the third news site")
@@ -124,7 +118,6 @@ func main() {
 	dateFilter := flag.Bool("date", false, "filters the date part")
 	descFilter := flag.Bool("description", false, "filters the description part")
 
-	// 2. Senin istediğin özel Yardım (-h) Menüsü
 	flag.Usage = func() {
 		fmt.Printf("Usage of %s:\n", os.Args[0])
 		fmt.Println(" -1\t\tdisplays the first news site")
